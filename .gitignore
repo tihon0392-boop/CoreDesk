@@ -1,0 +1,25 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Сборка PyInstaller и резервные копии
+build/
+dist/
+*.spec
+_backup_data/
+
+# Локальная база данных, PIN-код и пользовательские эмблемы
+Data/
+
+# Настройки PyCharm
+.idea/
+
+# Временные файлы дампов
+project_dump*.txt
+dump_final.txt
